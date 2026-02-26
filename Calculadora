@@ -1,0 +1,67 @@
+print("Digite a para soma;")
+print("Digite b para subtração;")
+print("Digite c para divisão;")
+print("Digite d para mutiplicação:")
+print("Digite e para pontenciação;")
+print("Digite f para radiciação.")
+eq = input("Selecione a equação:")
+
+if eq == "a" :
+   v1 = input("Insira o 1° valor: ")
+   v1 = int(v1)
+   v2 = input("Insira o 2° valor: ")
+   v2 = int(v2)
+   
+   result = v1 + v2
+   
+   print("O resultado da soma é: ", v1, "+", v2, "=", result)
+ 
+if eq == "b" :
+   v1 = input("Insira o 1° valor: ")
+   v1 = int(v1)
+   v2 = input("Insira o 2° valor: ")
+   v2 = int(v2)
+   
+   result = v1 - v2
+   
+   print("O resultado da subtração é: ", v1, "-", v2, "=", result)
+
+if eq == "c" :
+   v1 = input("Insira o 1° valor: ")
+   v1 = int(v1)
+   v2 = input("Insira o 2° valor: ")
+   v2 = int(v2)
+   
+   result = v1 / v2
+   
+   print("O resultado da divisão é: ", v1, "/", v2, "=", result)
+   
+if eq == "d" :
+   v1 = input("Insira o 1° valor: ")
+   v1 = int(v1)
+   v2 = input("Insira o 2° valor: ")
+   v2 = int(v2)
+   
+   result = v1 * v2
+   
+   print("O resultado da multiplicação é: ", v1, "*", v2, "=", result)
+   
+if eq == "e" :
+   v1 = input("Insira o 1° valor: ")
+   v1 = int(v1)
+   v2 = input("Insira o valor que será elevado ")
+   v2 = int(v2)
+   
+   result = v1**v2
+   
+   print("O resultado da potência é: ", v1, "^", v2, "=", result)
+   
+if eq == "f" :
+   v1 = input("Insira o valor da raiz: ")
+   v1 = int(v1)
+ 
+   
+   result = v1 ** (1/2)
+   
+   print("A raiz quadrada de: ", v1, "é", result)
+input()
